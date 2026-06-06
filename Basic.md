@@ -1,5 +1,5 @@
 
 ## LLD
     - Scalability
-    - Maintainability
-    - Reusability
+    - Maintainability -> Debug easy
+    - Reusability - Plus & Play -> code should not be tighly coupled
