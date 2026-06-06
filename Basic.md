@@ -1,0 +1,5 @@
+
+## LLD
+    - Scalability
+    - Maintainability
+    - Reusability
